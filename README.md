@@ -89,3 +89,7 @@ Daha fazla detay için [CONTRIBUTING.md](./CONTRIBUTING.md) dosyasına bakın.
 
 ## 📜 Lisans
 Bu proje **MIT Lisansı** ile lisanslanmıştır. İnşa etmeye devam edin!
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
